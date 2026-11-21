@@ -5,6 +5,8 @@ cv:
   location: Urbana, Illinois
   website: https://jaehoon-hahm.github.io/
   sections:
+    Research Interests:
+      - bullet: 'AI for Science; ML + Quantum; generative models; geometric representation learning; foundation model pre-training; reward post-training.'
     Education:
       - institution: University of Illinois Urbana-Champaign
         location: Urbana, IL
@@ -27,14 +29,21 @@ cv:
           - "Thesis: Isometric Representation Learning for Disentangled Latent Space of Diffusion Models."
       - institution: Seoul National University
         location: Seoul, South Korea
-        area: Physics, minor in Mathematics
-        studyType: B.S. in Physics, minor in Mathematics
+        area: Physics and Mathematics
+        studyType: B.S. in Physics and Mathematics
         start_date: 2016-03
         end_date: 2022-02
         highlights:
           - "B.S. Advisor: [Young June Park](https://ece.snu.ac.kr/en/community/news?bbsidx=54484&md=v)."
           - "Thesis: Improvement in Variational Quantum Algorithms by Measurement Simplification."
           - "Mandatory military service: Republic of Korea Army, July 2019–February 2021."
+      - institution: Seoul Science High School
+        location: Seoul, South Korea
+        studyType: Graduated with Distinction
+        start_date: 2013-03
+        end_date: 2016-02
+        highlights:
+          - One year early matriculation to a high school for gifted students in science.
     Experience:
       - company: Meta Reality Labs
         position: Research Scientist Intern
@@ -42,22 +51,31 @@ cv:
         start_date: 2026-05
         end_date: 2027-01
         highlights:
-          - Working with Jogendra N. Kundu on self-distillation, self-supervised learning, and representation learning for AR/VR devices.
-          - VFMDistill explores eye tracking with zero or few target-device examples.
+          - "Mentor: Jogendra N. Kundu."
+          - Research in agentic AI for developing eye-tracking models for AR/VR devices.
+          - "Paper: Zero-shot Ensemble Teacher Foundation Model for Eye Tracking with Zero or Few Target Device Data."
+    Misc. Research Experience:
+      - bullet: '**Graduate Research Assistant**, Statistics & Data Science, Yonsei University (March–August 2024). Advisor: Daniel K. Park. Generative modeling of quantum distributions with functional flow matching.'
+      - bullet: '**Graduate Research Assistant**, Samsung Research C-LAB (March–August 2024). Advisor: Joonseok Lee. Measured video-text alignment using pretrained VLMs.'
+      - bullet: '**Undergraduate Research Assistant**, ECE, Seoul National University (July 2018–April 2019; February–November 2021). Advisor: Young June Park. Measurement simplification for variational quantum algorithms and quantum KNN using IBM quantum computers.'
+      - bullet: '**Undergraduate Research Assistant**, CSE, Seoul National University (February–November 2021). Advisor: Taehyun Kim. Measured gate fidelities with randomized benchmarking on IBM Qiskit.'
+      - bullet: '**Undergraduate Research Assistant**, Physics, Seoul National University (July–November 2021). Advisor: Hyunyong Choi. Diamond NV center control experiments.'
+      - bullet: '**Republic of Korea Army** (July 2019–February 2021). Chemical, Biological, Radiological, and Nuclear Reconnaissance, 5th Infantry Division; discharged as sergeant.'
     Patent:
       - bullet: '**SummDiff: Generative Modeling of Video Summarization with Diffusion.** Korea Patent, 2025.'
-    Teaching and Service:
+    Teaching Experience:
       - bullet: 'Teaching Assistant, UIUC PHYS 212: University Physics, Electricity and Magnetism (2025).'
       - bullet: 'Teaching Assistant, UIUC PHYS 435: Electromagnetic Fields I (2024).'
-      - bullet: 'Teaching Assistant, SNU Principles and Applications of Data Science (2023).'
+      - bullet: 'Teaching Assistant, SNU M2480.001100: Principles and Applications of Data Science (2023).'
+    Professional Experience:
       - bullet: 'Conference reviewer: NeurIPS 2026 and ICLR 2027.'
     Skills:
       - name: Programming
         keywords: [Python, C, C++, Java, MATLAB, Mathematica]
-      - name: Machine Learning
+      - name: Deep Learning
         keywords: [PyTorch, JAX, TensorFlow, NumPy]
       - name: Quantum Computing
-        keywords: [Qiskit, Cirq, PennyLane, TensorFlow Quantum]
+        keywords: [IBM Qiskit, Google Cirq, PennyLane, TensorFlow Quantum]
     Languages:
       - name: Korean
         fluency: Native

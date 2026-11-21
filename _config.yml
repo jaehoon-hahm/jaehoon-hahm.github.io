@@ -373,7 +373,7 @@ scholar:
   details_link: Details
 
   query: "@*"
-  sort_by: year, title
+  sort_by: year, sort_index
   order: descending, ascending
   group_by: year
   group_order: descending
@@ -411,6 +411,7 @@ filtered_bibtex_keywords:
     poster,
     preview,
     selected,
+    sort_index,
     slides,
     supp,
     video,
